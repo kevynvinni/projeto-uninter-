@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VidaPlus - SGHSS (Frontend meu prototipo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="Sistema VidaPlus - Protótipo">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <h1 class="brand">VidaPlus</h1>
+      <nav aria-label="Menu principal">
+        <button class="nav-btn" data-view="dashboard">Dashboard</button>
+        <button class="nav-btn" data-view="patients">Pacientes</button>
+        <button class="nav-btn" data-view="professionals">Profissionais</button>
+        <button class="nav-btn" data-view="admin">Administração</button>
+        <button class="nav-btn" data-view="telemed">Telemedicina</button>
+        <button class="nav-btn" data-view="audit">Auditoria</button>
+      </nav>
+      <div class="lgpd" aria-live="polite">
+        <small>LGPD: dados sensíveis simulados.</small>
+        <button id="consentBtn" aria-pressed="false">Aceitar termos</button>
+      </div>
+    </aside>
+    <main class="content" id="content" tabindex="0" role="main" aria-live="polite">
+      <!-- content rendered by JS -->
+    </main>
+  </div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
